@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Mobile Development — Native Android and cross-platform apps with Kotlin, Flutter, Firebase. 5 featured projects including health, finance, and nutrition apps." />
+    <title>Mobile Development — Daris Hafizh</title>
+    <link rel="icon" type="image/png" href="images/3d-render-gray-backpack.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__logo">Daris Hafizh</a>
+        <ul class="nav__links" id="nav-links">
+          <li class="nav__item nav__item--has-dropdown">
+            <a href="index.html#services" class="nav__link">Expertise</a>
+            <ul class="nav__dropdown">
+              <li><a href="web-development.html" class="nav__dropdown-link">Web Development</a></li>
+              <li><a href="mobile-development.html" class="nav__dropdown-link">Mobile Development</a></li>
+              <li><a href="ui-ux-design.html" class="nav__dropdown-link">UI UX Design</a></li>
+              <li><a href="data-analytics.html" class="nav__dropdown-link">Data Analytics</a></li>
+            </ul>
+          </li>
+          <li class="nav__item"><a href="index.html#about" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="index.html#skills" class="nav__link">Skills</a></li>
+          <li class="nav__item"><a href="index.html#experience" class="nav__link">Experience</a></li>
+          <li class="nav__item"><a href="index.html#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      </nav>
+
+      <section class="service-page__hero">
+        <div class="divider"></div>
+        <span class="service-page__label">Expertise</span>
+        <h1 class="service-page__title">Mobile Development</h1>
+        <div class="divider"></div>
+      </section>
+
+      <section class="service-page__content">
+        <div class="service-page__inner">
+          <div class="service-page__block reveal">
+            <h2 class="service-page__heading">My Approach</h2>
+            <p>
+              I develop Android applications that solve real-world problems — from healthcare monitoring to smart nutrition tracking. Trained through Bangkit Academy (Google, GoTo & Traveloka), I focus on clean architecture, API
+              integration, and incorporating machine learning models to create intelligent mobile experiences.
+            </p>
+          </div>
+
+          <div class="service-page__block reveal">
+            <h2 class="service-page__heading">What I Deliver</h2>
+            <p>
+              A production-ready mobile application with clean architecture, API integration, and polished UI/UX. Deliverables include the source code, APK/AAB build files, technical documentation, and deployment guidance. Built following
+              SOLID principles for easy maintenance and future feature expansion.
+            </p>
+          </div>
+
+          <div class="divider service-page__divider"></div>
+
+          <div class="service-page__projects reveal">
+            <h2 class="service-page__heading">Featured Projects</h2>
+          </div>
+
+          <div class="project-carousel reveal">
+            <div class="project-carousel__track">
+              <!-- 1. Ranting -->
+              <div class="project-carousel__slide active">
+                <div class="project-card">
+                  <div class="project-card__image-wrapper">
+                    <img src="images/portfolio-mobile-ranting.jpg" alt="Ranting - Stunting Detection App" class="project-card__image" />
+                  </div>
+                  <div class="project-card__content">
+                    <span class="project-card__label">Research Collaboration</span>
+                    <h3 class="project-card__title">Ranting</h3>
+                    <p class="project-card__org">Faculty Research · Application Developer</p>
+                    <p class="project-card__desc">
+                      An impactful Android app empowering parents to proactively monitor their child's growth and detect potential stunting. Integrating a 98%-accurate ML API, it features instant risk assessments, tailored nutrition advice,
+                      visual growth trackers, and full offline support for reliable access anywhere.
+                    </p>
+                    <div class="project-card__tech"><span>Kotlin</span><span>ML Integration</span><span>REST API</span><span>Room Database</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 2. ImuNaku App -->
+              <div class="project-carousel__slide">
+                <div class="project-card">
+                  <div class="project-card__image-wrapper">
+                    <img src="images/portfolio-mobile-imunaku.jpg" alt="ImuNaku Mobile App" class="project-card__image" />
+                  </div>
+                  <div class="project-card__content">
+                    <span class="project-card__label">Thesis Project</span>
+                    <h3 class="project-card__title">ImuNaku — Vaccination Tracking App</h3>
+                    <p class="project-card__org">Final Year Project · Mobile Application</p>
+                    <p class="project-card__desc">
+                      A comprehensive vaccination tracking mobile app for parents to monitor their child's immunization status. Features smart scheduling with push notifications, Early Warning System for missed vaccinations, vaccination
+                      history records, and integration with Posyandu health data via REST API.
+                    </p>
+                    <div class="project-card__tech"><span>Kotlin</span><span>Room Database</span><span>REST API</span><span>Push Notifications</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. ASING! -->
+              <div class="project-carousel__slide">
+                <div class="project-card">
+                  <div class="project-card__image-wrapper">
+                    <img src="images/portfolio-mobile-asing.jpg" alt="ASING! App" class="project-card__image" />
+                  </div>
+                  <div class="project-card__content">
+                    <span class="project-card__label">Bangkit Academy Capstone</span>
+                    <h3 class="project-card__title">ASING! (Awas Stunting) — Maternal Monitoring</h3>
+                    <p class="project-card__org">Bangkit Academy · Team Project</p>
+                    <p class="project-card__desc">
+                      An ML-powered food classification app for maternal nutrition monitoring. Mothers take photos of meals to automatically track calorie and nutrient intake, receive personalized dietary recommendations, and monitor weight
+                      gain throughout pregnancy to prevent stunting.
+                    </p>
+                    <div class="project-card__tech"><span>Kotlin</span><span>TensorFlow Lite</span><span>Camera API</span><span>Firebase</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 4. Cashflow -->
+              <div class="project-carousel__slide">
+                <div class="project-card">
+                  <div class="project-card__image-wrapper">
+                    <img src="images/portfolio-mobile-cashflow.jpeg" alt="Cashflow Budget Planner" class="project-card__image" />
+                  </div>
+                  <div class="project-card__content">
+                    <span class="project-card__label">Personal Project</span>
+                    <h3 class="project-card__title">Cashflow</h3>
+                    <p class="project-card__org">Personal Project · Mobile Application</p>
+                    <p class="project-card__desc">
+                      A personal finance app for tracking income, expenses, and multiple wallets. Key features include monthly budget planning, expense categorization, interactive spending analytics, and secure local data storage, all
+                      wrapped in a modern glassmorphism UI.
+                    </p>
+                    <div class="project-card__tech"><span>Flutter</span><span>Dart</span><span>Shared Preferences</span><span>FL Chart</span><span>Cupertino Icons</span></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 5. Portion Craft -->
+              <div class="project-carousel__slide">
+                <div class="project-card">
+                  <div class="project-card__image-wrapper">
+                    <img src="images/portfolio-mobile-portion-craft.jpeg" alt="Portion Craft App" class="project-card__image" />
+                  </div>
+                  <div class="project-card__content">
+                    <span class="project-card__label">Personal Project</span>
+                    <h3 class="project-card__title">Portion Craft</h3>
+                    <p class="project-card__org">Personal Project · Mobile Application</p>
+                    <p class="project-card__desc">
+                      A meal planning and recipe management app for creating, organizing, and scheduling daily meals. Features local storage for saving recipes with detailed ingredients and cooking steps, alongside a customizable meal
+                      planner to help users track and manage their diet portions effectively.
+                    </p>
+                    <div class="project-card__tech"><span>Flutter</span><span>Riverpod</span><span>Hive Database</span><span>GoRouter</span><span>Material Design</span><span>Flex Color Scheme</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-carousel__nav">
+              <button class="project-carousel__arrow project-carousel__arrow--prev" aria-label="Previous project">←</button>
+              <div class="project-carousel__dots"></div>
+              <button class="project-carousel__arrow project-carousel__arrow--next" aria-label="Next project">→</button>
+            </div>
+            <div class="project-carousel__counter"></div>
+          </div>
+
+          <div class="divider service-page__divider"></div>
+
+          <div class="service-page__tech reveal">
+            <h2 class="service-page__heading">Technology Stack</h2>
+            <div class="service-page__tech-grid">
+              <span class="service-page__tech-item">Kotlin</span>
+              <span class="service-page__tech-item">Flutter</span>
+              <span class="service-page__tech-item">Firebase</span>
+              <span class="service-page__tech-item">Room Database</span>
+              <span class="service-page__tech-item">REST API</span>
+              <span class="service-page__tech-item">ML Integration</span>
+              <span class="service-page__tech-item">Figma</span>
+              <span class="service-page__tech-item">Git</span>
+            </div>
+          </div>
+
+          <div class="service-page__cta reveal">
+            <div class="divider divider--thin"></div>
+            <p>Have a mobile app idea? Let's build it together.</p>
+            <a href="index.html#contact" class="cta-banner__btn">Get In Touch</a>
+            <div class="divider divider--thin" style="margin-top: 30px"></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="divider divider--thin divider--light" style="margin: 0 var(--page-padding) 20px"></div>
+        <div class="footer__social">
+          <a href="https://www.linkedin.com/in/daris-hafizh" class="footer__social-link" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/" class="footer__social-link" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:darishafizh2021@gmail.com" class="footer__social-link">Email</a>
+        </div>
+        <p class="footer__copy">&copy; 2026 Muhammad Daris Hafizh Permana. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

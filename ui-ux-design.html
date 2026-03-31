@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="UI/UX Design — User-centered interface design through research, wireframing, prototyping, and usability testing. Featured project: GoBran." />
+    <title>UI/UX Design — Daris Hafizh</title>
+    <link rel="icon" type="image/png" href="images/3d-render-gray-backpack.png" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav__logo">Daris Hafizh</a>
+        <ul class="nav__links" id="nav-links">
+          <li class="nav__item nav__item--has-dropdown">
+            <a href="index.html#services" class="nav__link">Expertise</a>
+            <ul class="nav__dropdown">
+              <li><a href="web-development.html" class="nav__dropdown-link">Web Development</a></li>
+              <li><a href="mobile-development.html" class="nav__dropdown-link">Mobile Development</a></li>
+              <li><a href="ui-ux-design.html" class="nav__dropdown-link">UI UX Design</a></li>
+              <li><a href="data-analytics.html" class="nav__dropdown-link">Data Analytics</a></li>
+            </ul>
+          </li>
+          <li class="nav__item"><a href="index.html#about" class="nav__link">About</a></li>
+          <li class="nav__item"><a href="index.html#skills" class="nav__link">Skills</a></li>
+          <li class="nav__item"><a href="index.html#experience" class="nav__link">Experience</a></li>
+          <li class="nav__item"><a href="index.html#contact" class="nav__link">Contact</a></li>
+        </ul>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Toggle navigation"><span></span><span></span><span></span></button>
+      </nav>
+
+      <section class="service-page__hero">
+        <div class="divider"></div>
+        <span class="service-page__label">Expertise</span>
+        <h1 class="service-page__title">UI/UX Design</h1>
+        <div class="divider"></div>
+      </section>
+
+      <section class="service-page__content">
+        <div class="service-page__inner">
+          <div class="service-page__block reveal">
+            <h2 class="service-page__heading">My Approach</h2>
+            <p>
+              I design with users in mind — starting from research and discovery, moving through wireframing and prototyping, and validating with usability testing. As both a designer and developer, I understand technical constraints and
+              create designs that are not only beautiful but also implementable and scalable.
+            </p>
+          </div>
+
+          <div class="service-page__block reveal">
+            <h2 class="service-page__heading">What I Deliver</h2>
+            <p>
+              A complete design package including user research findings, wireframes, high-fidelity prototypes in Figma, and a reusable design system. All assets are documented for seamless developer handoff, with interaction specifications
+              and responsive breakpoint guidelines.
+            </p>
+          </div>
+
+          <div class="divider service-page__divider"></div>
+
+          <div class="service-page__projects reveal">
+            <h2 class="service-page__heading">Featured Projects</h2>
+          </div>
+
+          <div class="project-carousel reveal">
+            <div class="project-carousel__track">
+              <!-- 1. GoBran -->
+              <div class="project-carousel__slide active">
+                <div class="project-card">
+                  <div class="project-card__image-wrapper">
+                    <img src="images/portfolio-uiux-gobran.jpg" alt="GoBran UI/UX Design" class="project-card__image" />
+                  </div>
+                  <div class="project-card__content">
+                    <span class="project-card__label">Design Project</span>
+                    <h3 class="project-card__title">GoBran</h3>
+                    <p class="project-card__org">UI/UX Design Project</p>
+                    <p class="project-card__desc">
+                      An AI-powered personal carbon footprint tracker that transforms daily climate actions into a gamified, rewarding experience. Designed with an intuitive "less effort, more impact" approach, it features challenge-based rewards and social sharing to help users build sustainable green habits toward the 2060 net-zero emission goal.
+                    </p>
+                    <div class="project-card__tech"><span>Figma</span><span>Gamification</span><span>Prototyping</span><span>User Flow</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-carousel__nav">
+              <button class="project-carousel__arrow project-carousel__arrow--prev" aria-label="Previous project">←</button>
+              <div class="project-carousel__dots"></div>
+              <button class="project-carousel__arrow project-carousel__arrow--next" aria-label="Next project">→</button>
+            </div>
+            <div class="project-carousel__counter"></div>
+          </div>
+
+          <div class="divider service-page__divider"></div>
+
+          <div class="service-page__tech reveal">
+            <h2 class="service-page__heading">Design Tools & Methods</h2>
+            <div class="service-page__tech-grid">
+              <span class="service-page__tech-item">Figma</span>
+              <span class="service-page__tech-item">User Research</span>
+              <span class="service-page__tech-item">Wireframing</span>
+              <span class="service-page__tech-item">Prototyping</span>
+              <span class="service-page__tech-item">Usability Testing</span>
+              <span class="service-page__tech-item">Design System</span>
+              <span class="service-page__tech-item">Information Architecture</span>
+            </div>
+          </div>
+
+          <div class="service-page__cta reveal">
+            <div class="divider divider--thin"></div>
+            <p>Need a design that puts your users first?</p>
+            <a href="index.html#contact" class="cta-banner__btn">Get In Touch</a>
+            <div class="divider divider--thin" style="margin-top: 30px"></div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="divider divider--thin divider--light" style="margin: 0 var(--page-padding) 20px"></div>
+        <div class="footer__social">
+          <a href="https://www.linkedin.com/in/daris-hafizh" class="footer__social-link" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://github.com/" class="footer__social-link" target="_blank" rel="noopener">GitHub</a>
+          <a href="mailto:darishafizh2021@gmail.com" class="footer__social-link">Email</a>
+        </div>
+        <p class="footer__copy">&copy; 2026 Muhammad Daris Hafizh Permana. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
