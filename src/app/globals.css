@@ -2,9 +2,6 @@
    EDITORIAL / NEWSPAPER STYLE PORTFOLIO
    ======================================== */
 
-/* Google Fonts Import */
-@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500;1,600;1,700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&display=swap');
-
 /* ---- CSS Variables ---- */
 :root {
   --color-bg-outer: #c4b49e;
@@ -274,10 +271,6 @@ a:hover {
   margin: 8px 0 0;
 }
 
-.hero__tagline {
-  padding: 12px 0;
-}
-
 .hero__subtitle {
   font-family: var(--font-accent);
   font-size: 1rem;
@@ -367,6 +360,7 @@ a:hover {
   text-transform: none;
   margin: 0;
   color: var(--color-text-secondary);
+  padding: 12px 0;
 }
 
 /* Services top divider sits right below hero quote */
@@ -636,7 +630,7 @@ a:hover {
 }
 
 /* ========================================
-   PORTFOLIO SECTION
+   PORTFOLIO / EXPERIENCE SECTION
    ======================================== */
 .portfolio {
   padding: var(--section-gap) 0 40px;
@@ -1064,68 +1058,6 @@ a:hover {
   margin: 50px 0;
 }
 
-/* Case Study */
-.service-page__case {
-  margin-bottom: 20px;
-}
-
-.service-page__case-label {
-  font-family: var(--font-accent);
-  font-size: 0.88rem;
-  letter-spacing: 0.25em;
-  text-transform: uppercase;
-  color: var(--color-text-muted);
-  margin-bottom: 8px;
-}
-
-.service-page__case-title {
-  font-family: var(--font-display);
-  font-size: 1.3rem;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  line-height: 1.4;
-  color: var(--color-text-primary);
-  margin-bottom: 30px;
-}
-
-.service-page__case-body h3 {
-  font-family: var(--font-display);
-  font-size: 1.1rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  margin-top: 30px;
-  margin-bottom: 10px;
-  color: var(--color-text-primary);
-}
-
-.service-page__case-body h3:first-child {
-  margin-top: 0;
-}
-
-.service-page__case-body ul {
-  list-style: none;
-  padding: 0;
-  margin: 15px 0;
-}
-
-.service-page__case-body ul li {
-  font-family: var(--font-body);
-  font-size: 0.95rem;
-  line-height: 1.7;
-  color: var(--color-text-secondary);
-  padding-left: 20px;
-  position: relative;
-  margin-bottom: 10px;
-}
-
-.service-page__case-body ul li::before {
-  content: '—';
-  position: absolute;
-  left: 0;
-  color: var(--color-text-muted);
-}
-
 /* Tech Stack Grid */
 .service-page__tech {
   margin-bottom: 50px;
@@ -1194,6 +1126,7 @@ a:hover {
 .project-card__image-wrapper {
   overflow: hidden;
   background-color: var(--color-bg-page-alt);
+  cursor: zoom-in;
 }
 
 .project-card__image {
@@ -1327,7 +1260,7 @@ a:hover {
 /* Inside carousel, project-card maintains fixed height so it won't jump */
 .project-carousel .project-card {
   margin-bottom: 0;
-  height: 480px; 
+  height: 480px;
 }
 
 /* Let the image fill its container's grid track explicitly */
@@ -1424,10 +1357,6 @@ a:hover {
     font-size: 2rem;
   }
 
-  .service-page__case-title {
-    font-size: 1.1rem;
-  }
-
   .project-card {
     grid-template-columns: 1fr;
   }
@@ -1450,6 +1379,10 @@ a:hover {
 
   .project-carousel__track {
     min-height: auto;
+  }
+
+  .project-carousel .project-card {
+    height: auto;
   }
 
   .project-carousel__arrow {
@@ -1570,9 +1503,4 @@ a:hover {
   text-transform: uppercase;
   text-align: center;
   max-width: 80%;
-}
-
-/* Make project images clickable */
-.project-card__image-wrapper {
-  cursor: zoom-in;
 }
