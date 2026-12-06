@@ -1,30 +1,18 @@
-'use client'
-
-import { useState } from 'react'
-import type { Service, Skill, Experience } from '@/lib/types'
-import Navbar from '@/components/Navbar'
-import Footer from '@/components/Footer'
-import Divider from '@/components/Divider'
-import SectionHeader from '@/components/SectionHeader'
-import ScrollReveal from '@/components/ScrollReveal'
-import ContactForm from '@/components/ContactForm'
-import Lightbox from '@/components/Lightbox'
-import Link from 'next/link'
-
-interface HomeClientProps {
-  services: Service[]
-  skills: Skill[]
-  experiences: Experience[]
-}
-
-export default function HomeClient({ services, skills, experiences }: HomeClientProps) {
-  const [lightbox, setLightbox] = useState({ isOpen: false, src: '', alt: '', caption: '' })
-
-  const navItems = services.map(s => ({ slug: s.slug, title: s.title }))
-
-  return (
-    <div className="page">
-      <Navbar services={navItems} />
+'use client';
+import { useState } from 'react';
+import Navbar from '@/components/Navbar';
+import Footer from '@/components/Footer';
+import Divider from '@/components/Divider';
+import SectionHeader from '@/components/SectionHeader';
+import ScrollReveal from '@/components/ScrollReveal';
+import ContactForm from '@/components/ContactForm';
+import Lightbox from '@/components/Lightbox';
+import Link from 'next/link';
+export default function HomeClient({ services, skills, experiences }) {
+    const [lightbox, setLightbox] = useState({ isOpen: false, src: '', alt: '', caption: '' });
+    const navItems = services.map(s => ({ slug: s.slug, title: s.title }));
+    return (<div className="page">
+      <Navbar services={navItems}/>
 
       {/* ======== HERO SECTION ======== */}
       <section className="hero" id="hero">
@@ -35,7 +23,7 @@ export default function HomeClient({ services, skills, experiences }: HomeClient
 
         <div className="hero__image-wrapper">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/hero-illustration.png" alt="Software Engineering Expertise Lifecycle" className="hero__image" />
+          <img src="/images/hero-illustration.png" alt="Software Engineering Expertise Lifecycle" className="hero__image"/>
         </div>
 
         <div className="hero__actions">
@@ -44,7 +32,7 @@ export default function HomeClient({ services, skills, experiences }: HomeClient
           <a href="https://github.com/darishafizh" className="hero__btn hero__btn--outline" target="_blank" rel="noopener">GitHub</a>
         </div>
 
-        <Divider thin />
+        <Divider thin/>
         <h2 className="hero__tagline">&ldquo;Every project represents a structured learning process, where experience evolves into knowledge and knowledge evolves into better solutions.&rdquo;</h2>
       </section>
 
@@ -54,22 +42,20 @@ export default function HomeClient({ services, skills, experiences }: HomeClient
           <Divider />
         </div>
 
-        <SectionHeader label="What I Do" title="Expertise" />
+        <SectionHeader label="What I Do" title="Expertise"/>
 
         <ScrollReveal className="services__intro">
           <p>With experience across web development, mobile apps, UI/UX design, and data analytics, I deliver end-to-end digital solutions. Each expertise area below showcases my approach and featured projects.</p>
         </ScrollReveal>
 
         <div className="services__grid">
-          {services.map((service) => (
-            <Link href={`/expertise/${service.slug}`} className="service-card reveal visible" key={service.id}>
+          {services.map((service) => (<Link href={`/expertise/${service.slug}`} className="service-card reveal visible" key={service.id}>
               <span className="service-card__icon">{service.icon}</span>
               <h3 className="service-card__title">{service.title}</h3>
               <p className="service-card__text">{service.description}</p>
               <p className="service-card__tools">{service.tools}</p>
               <span className="service-card__link">View Projects →</span>
-            </Link>
-          ))}
+            </Link>))}
         </div>
       </section>
 
@@ -79,12 +65,12 @@ export default function HomeClient({ services, skills, experiences }: HomeClient
           <Divider />
         </div>
 
-        <SectionHeader label="Learn More" title="About Me" />
+        <SectionHeader label="Learn More" title="About Me"/>
 
         <ScrollReveal className="about__content">
           <div className="about__image-wrapper">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/images/about.jpeg" alt="Muhammad Daris Hafizh Permana" className="about__image" />
+            <img src="/images/about.jpeg" alt="Muhammad Daris Hafizh Permana" className="about__image"/>
           </div>
 
           <div className="about__text">
@@ -108,28 +94,24 @@ export default function HomeClient({ services, skills, experiences }: HomeClient
 
         {/* CTA Banner */}
         <ScrollReveal className="cta-banner">
-          <Divider thin />
+          <Divider thin/>
           <h3 className="cta-banner__title">Have a project in mind? Let&apos;s turn your ideas into reality.</h3>
           <a href="#contact" className="cta-banner__btn">Get In Touch</a>
-          <Divider thin style={{ marginTop: '30px' }} />
+          <Divider thin style={{ marginTop: '30px' }}/>
         </ScrollReveal>
       </section>
 
       {/* ======== SKILLS ======== */}
       <section className="skills" id="skills">
-        <SectionHeader label="Technical Proficiency" title="Skills" />
+        <SectionHeader label="Technical Proficiency" title="Skills"/>
 
         <ScrollReveal className="skills__grid">
-          {skills.map((skill) => (
-            <div className="skills__category" key={skill.id}>
+          {skills.map((skill) => (<div className="skills__category" key={skill.id}>
               <h3 className="skills__category-title">{skill.category}</h3>
               <div className="skills__tags">
-                {skill.items.map((item) => (
-                  <span className="skills__tag" key={item}>{item}</span>
-                ))}
+                {skill.items.map((item) => (<span className="skills__tag" key={item}>{item}</span>))}
               </div>
-            </div>
-          ))}
+            </div>))}
         </ScrollReveal>
       </section>
 
@@ -139,23 +121,17 @@ export default function HomeClient({ services, skills, experiences }: HomeClient
           <Divider />
         </div>
 
-        <SectionHeader label="Work Experience" title="Experience" />
+        <SectionHeader label="Work Experience" title="Experience"/>
 
         <div className="portfolio__grid">
-          {experiences.map((exp) => (
-            <ScrollReveal key={exp.id} className="portfolio-card">
+          {experiences.map((exp) => (<ScrollReveal key={exp.id} className="portfolio-card">
               <div className="portfolio-card__image-wrapper">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={exp.image_url}
-                  alt={exp.company}
-                  className="portfolio-card__image"
-                  style={exp.image_style ? {
-                    objectFit: (exp.image_style.objectFit as React.CSSProperties['objectFit']) || undefined,
-                    backgroundColor: exp.image_style.backgroundColor || undefined,
-                    padding: exp.image_style.padding || undefined,
-                  } : undefined}
-                />
+                <img src={exp.image_url} alt={exp.company} className="portfolio-card__image" style={exp.image_style ? {
+                objectFit: exp.image_style.objectFit || undefined,
+                backgroundColor: exp.image_style.backgroundColor || undefined,
+                padding: exp.image_style.padding || undefined,
+            } : undefined}/>
                 <div className="portfolio-card__overlay">
                   <h3 className="portfolio-card__company">{exp.company}</h3>
                   <p className="portfolio-card__desc">{exp.description}</p>
@@ -165,8 +141,7 @@ export default function HomeClient({ services, skills, experiences }: HomeClient
                 <h3 className="portfolio-card__info-company">{exp.company}</h3>
                 <p className="portfolio-card__info-desc">{exp.role} · {exp.period} · {exp.location}</p>
               </div>
-            </ScrollReveal>
-          ))}
+            </ScrollReveal>))}
         </div>
       </section>
 
@@ -176,7 +151,7 @@ export default function HomeClient({ services, skills, experiences }: HomeClient
           <Divider />
         </div>
 
-        <SectionHeader label="Let's Work Together" title="Contact" />
+        <SectionHeader label="Let's Work Together" title="Contact"/>
 
         <ScrollReveal className="contact__content">
           <div className="contact__columns">
@@ -200,13 +175,6 @@ export default function HomeClient({ services, skills, experiences }: HomeClient
 
       <Footer />
 
-      <Lightbox
-        src={lightbox.src}
-        alt={lightbox.alt}
-        caption={lightbox.caption}
-        isOpen={lightbox.isOpen}
-        onClose={() => setLightbox(prev => ({ ...prev, isOpen: false }))}
-      />
-    </div>
-  )
+      <Lightbox src={lightbox.src} alt={lightbox.alt} caption={lightbox.caption} isOpen={lightbox.isOpen} onClose={() => setLightbox(prev => ({ ...prev, isOpen: false }))}/>
+    </div>);
 }
