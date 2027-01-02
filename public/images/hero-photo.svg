@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 600" width="470" height="600">
+  <!-- Placeholder. Ganti dengan foto PNG tanpa latar, lalu ubah HERO_PHOTO di HomePage.jsx -->
+  <g fill="#605ffd" fill-opacity="0.38">
+    <circle cx="235" cy="135" r="112"/>
+    <path d="M235 270c-130 0-215 80-225 220L0 600h470l-10-110C450 350 365 270 235 270z"/>
+  </g>
+</svg>

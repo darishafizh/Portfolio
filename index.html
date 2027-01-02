@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MDHP | Portfolio</title>
+    <meta name="description" content="Muhammad Daris Hafizh Permana — Software Developer &amp; Data Analyst. Builds national-scale monitoring systems, dashboards, web and mobile apps. Laravel, Python, SQL, Kotlin, Flutter." />
+    <meta name="keywords" content="software developer, data analyst, web developer, mobile developer, UI UX designer, frontend developer, React, Kotlin, Laravel, Figma, Flutter, portfolio" />
+    <script>
+      // Pasang tema sebelum halaman digambar supaya tidak berkedip.
+      ;(function () {
+        var theme
+        try {
+          theme = localStorage.getItem('theme')
+        } catch (e) {}
+        if (theme !== 'light' && theme !== 'dark') {
+          theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        }
+        document.documentElement.dataset.theme = theme
+      })()
+    </script>
+    <link rel="icon" href="/images/3d-render-gray-backpack.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

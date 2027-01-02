@@ -220,6 +220,24 @@ export const projects = [
     "sort_order": 7
   },
   {
+    "id": "project-18",
+    "title": "Samudra PKPN",
+    "slug": "samudra-pkpn",
+    "category": "web",
+    "label": "Professional Experience",
+    "organization": "National-Scale Integrated Monitoring & Evaluation Web System",
+    "description": "Unified the monitoring of 10 national priority programs in one web system, with S-curve construction progress tracking, interactive spatial maps, a macroeconomic Decision Support System for regional clustering, and fisheries production output tracking.",
+    "image_url": null,
+    "tech_stack": [
+      "Laravel",
+      "MySQL",
+      "Tailwind CSS",
+      "Alpine.js",
+      "Leaflet.js"
+    ],
+    "sort_order": 8
+  },
+  {
     "id": "project-8",
     "title": "Ranting",
     "slug": "ranting",
@@ -514,3 +532,78 @@ export const getExperiences = () => [...experiences].sort(bySort)
 export const getServiceBySlug = (slug) => services.find((s) => s.slug === slug) || null
 export const getProjectsByCategory = (category) =>
   projects.filter((p) => p.category === category).sort(bySort)
+
+// Cerita singkat di bagian About. Satu string = satu paragraf.
+export const aboutStory = [
+  'I am a software developer and data analyst from Purwakarta, Indonesia. I studied Software Engineering Technology at Politeknik Enjinering Indorama (2021 – 2025) and earned a Bachelor of Applied Computer Science with a GPA of 3.39 out of 4.00.',
+  'Campus life taught me to lead. I served on the Student Executive Board, chaired the Software Engineering Technology Student Association after a year in its cadre affairs division, and headed student resource development at the Journalist Student Activity Unit.',
+  'I keep learning through selected cohorts: Android development at Bangkit Academy by Google, GoTo and Traveloka, cross-platform apps with Flutter at IDCamp by Indosat Ooredoo Hutchison, and data science at Coding Camp powered by DBS Foundation.',
+  'At work, I have designed interfaces at Compunova since 2023, interned as a full-stack web developer at PT. Sava Jaya Anugerah, and now build national-scale monitoring systems at the Ministry of Marine Affairs and Fisheries.',
+]
+
+// Pengalaman kerja di bagian Experience. Satu item = satu perusahaan.
+export const workHistory = [
+  {
+    id: 'work-kkp',
+    place: 'Ministry of Marine Affairs & Fisheries',
+    location: 'Bureau of Planning · Jakarta',
+    roles: [
+      { role: 'Full Stack Web Developer & Data Analyst', period: 'Jun 2026 – Present' },
+      {
+        role: 'Programmer Intern',
+        period: 'Nov 2025 – May 2026',
+        points: [
+          'Centralized tracking of Presidential priority programs (KNMP, Thematic Aquaculture, BINS) and the Integrity Zone (WBK) with web-based monitoring and evaluation systems, improving visibility and transparency.',
+          'Accelerated data analysis and improved planning accuracy with dashboards for KNMP location distribution, thematic aquaculture planning and ministry budget realization.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'work-sja',
+    place: 'PT. Sava Jaya Anugerah',
+    location: 'Bekasi',
+    roles: [
+      {
+        role: 'Full-stack Web Developer Intern',
+        period: 'Sep 2024 – Dec 2024',
+        points: [
+          'Developed an Inventory Management System with Bootstrap, Laravel and jQuery AJAX to improve client asset tracking and reporting.',
+          'Developed an Investigation System to optimize company operations in handling policy investigations.',
+          'Gathered and analyzed requirements in client meetings, keeping features aligned with business needs.',
+          'Defined project specifications with the team and delivered on time, resulting in a faster deployment cycle.',
+        ],
+      },
+    ],
+  },
+  {
+    id: 'work-compunova',
+    place: 'Compunova',
+    location: 'Purwakarta',
+    roles: [
+      {
+        role: 'Frontend Developer & UI/UX Designer',
+        period: 'Mar 2023 – Present',
+        points: [
+          'Designed and developed responsive web and mobile interfaces for 3+ client projects with Figma, Bootstrap and Tailwind CSS.',
+          'Ran user testing and iterative design improvements, enhancing usability and client satisfaction.',
+          'Worked with backend developers on business logic integration and consistent design across platforms.',
+          'Conducted user interviews and requirement gathering for accurate feature implementation.',
+        ],
+      },
+    ],
+  },
+]
+
+// Statistik proyek dihitung dari daftar projects di atas.
+const projectCategories = [
+  { key: 'web', label: 'Web' },
+  { key: 'mobile', label: 'Mobile' },
+  { key: 'data', label: 'Data' },
+  { key: 'uiux', label: 'UI/UX' },
+]
+
+export const projectStats = {
+  total: projects.length,
+  categories: projectCategories.map((category) => ({ ...category, count: getProjectsByCategory(category.key).length })),
+}
